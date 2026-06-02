@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>D.C. Crochet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #ffe6f2;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 10px;
+        }
+
+        button {
+            background: hotpink;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🧶 D.C. Crochet 🧶</h1>
+    <p>Handmade with Love, Stitched with Style</p>
+
+    <div class="product">
+        <h2>Crochet Purse</h2>
+        <p>$20</p>
+        <button onclick="order('Crochet Purse')">Order Now</button>
+    </div>
+
+    <div class="product">
+        <h2>Crochet Keychain</h2>
+        <p>$5</p>
+        <button onclick="order('Crochet Keychain')">Order Now</button>
+    </div>
+
+    <script>
+        function order(item) {
+            alert("Thank you for ordering: " + item);
+        }
+    </script>
+
+</body>
+</html>
