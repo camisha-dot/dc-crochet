@@ -182,5 +182,18 @@ margin-top:20px;
 <p>💖 D.C. Crochet | Handmade With Love 💖</p>
 </footer>
 
-</body>
-</html>
+<script>
+function orderNow(item) {
+    let name = document.getElementById("customerName").value;
+
+    if (name === "") {
+        alert("Please enter your name first.");
+        return;
+    }
+
+    alert("Thank you, " + name +
+          "! Your order for " + item +
+          " has been received by D.C. Crochet.");
+
+
+        
