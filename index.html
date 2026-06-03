@@ -49,44 +49,138 @@
             alert("Thank you for ordering: " + item);
         }
     </script
+<!DOCTYPE html>
+<html>
+<head>
+<title>D.C. Crochet</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#fff0f7;
+margin:0;
+padding:0;
+}
+
+header{
+background:hotpink;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.search{
+text-align:center;
+padding:15px;
+}
+
+.search input{
+width:80%;
+padding:10px;
+border-radius:20px;
+border:1px solid #ddd;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.product{
+background:white;
+width:250px;
+margin:10px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:hotpink;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🧶 D.C. Crochet 🧶</h1>
+<p>Handmade With Love 💖</p>
+</header>
+
+<div class="search">
+<input type="text" placeholder="🔍 Search Crochet Items">
+</div>
+
+<div class="products">
+
+<div class="product">
+<h3>👜 Crochet Purse</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>$20</p>
+<button>🛒 Order Now</button>
+</div>
+
+<div class="product">
+<h3>🌹 Rose Bouquet</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>$20</p>
+<button>🛒 Order Now</button>
+</div>
+
+<div class="product">
+<h3>🧸 Teddy Bear</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>$30</p>
+<button>🛒 Order Now</button>
+</div>
+
+<div class="product">
+<h3>🎀 Scrunchie</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>$4</p>
+<button>🛒 Order Now</button>
+</div>
+
+<div class="product">
+<h3>👒 Bucket Hat</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>$15</p>
+<button>🛒 Order Now</button>
+</div>
+
+<div class="product">
+<h3>🧶 Custom Order</h3>
+<p>Made Just For You</p>
+<button>🛒 Order Now</button>
+</div>
+
+</div>
+
+<footer>
+<p>💖 D.C. Crochet | Handmade With Love 💖</p>
+</footer>
 
 </body>
 </html>
-<body>
-    <option>Scrunchie - $4</option>
-    <option>Headband - $8</option>
-    <option>Phone Pouch - $10</option>
-    <option>Wallet - $12</option>
-    <option>Beanie Hat - $12</option>
-    <option>Bucket Hat - $15</option>
-    <option>Water Bottle Holder - $15</option>
-    <option>Book Sleeve - $18</option>
-    <option>Crochet Purse - $20</option>
-    <option>Rose Bouquet - $20</option>
-    <option>Plushie - $25</option>
-    <option>Tote Bag - $30</option>
-    <option>Teddy Bear - $30</option>
-    <option>Laptop Sleeve - $35</option>
-    <option>Baby Blanket - $45</option>
-    <option>Coaster Set - $10</option>
-    <option>Custom Order - Price Varies</option>
-</select><br><br>
-
-<button onclick="orderNow()">🛒 Order Now</button>
-
-<p id="message"></p>
-
-<script>
-function orderNow() {
-    let name = document.getElementById("customerName").value;
-    let item = document.getElementById("item").value;
-
-    if(name === "") {
-        alert("Please enter your name.");
-        return;
-    }
-
-    document.getElementById("message").innerHTML =
-        "✅ Thank you, " + name +
-        "! Your order for " + item +
-        " has been received by D.C. Crochet."; 
